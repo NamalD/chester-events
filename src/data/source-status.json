@@ -1,8 +1,8 @@
 [
   {
     "id": "chester-bid",
-    "lastAttempt": "2026-11-29T10:00:23.044Z",
-    "lastSuccess": "2026-11-29T10:00:23.044Z",
+    "lastAttempt": "2026-11-30T11:18:07.124Z",
+    "lastSuccess": "2026-11-30T11:18:07.124Z",
     "parserVersion": "1.2.0",
     "state": "ok",
     "candidates": 60,
@@ -16,23 +16,23 @@
   },
   {
     "id": "telfords-warehouse",
-    "lastAttempt": "2026-11-29T10:00:23.044Z",
-    "lastSuccess": "2026-11-29T10:00:23.044Z",
+    "lastAttempt": "2026-11-30T11:18:07.124Z",
+    "lastSuccess": "2026-11-30T11:18:07.124Z",
     "parserVersion": "1.2.0",
     "state": "ok",
-    "candidates": 20,
+    "candidates": 21,
     "excluded": {
       "locality": 0,
       "scope": 0,
       "expired": 0
     },
-    "count": 20,
-    "message": "20 current local events verified"
+    "count": 21,
+    "message": "21 current local events verified"
   },
   {
     "id": "that-beer-place",
-    "lastAttempt": "2026-11-29T10:00:23.044Z",
-    "lastSuccess": "2026-11-29T10:00:23.044Z",
+    "lastAttempt": "2026-11-30T11:18:07.124Z",
+    "lastSuccess": "2026-11-30T11:18:07.124Z",
     "parserVersion": "1.2.0",
     "state": "ok",
     "candidates": 0,
@@ -46,7 +46,7 @@
   },
   {
     "id": "cheshire-swing-cats",
-    "lastAttempt": "2026-11-29T10:00:23.044Z",
+    "lastAttempt": "2026-11-30T11:18:07.124Z",
     "lastSuccess": null,
     "parserVersion": "1.2.0",
     "state": "error",
@@ -55,7 +55,7 @@
   },
   {
     "id": "ticketmaster-discovery",
-    "lastAttempt": "2026-11-29T10:00:23.044Z",
+    "lastAttempt": "2026-11-30T11:18:07.124Z",
     "lastSuccess": null,
     "parserVersion": "1.2.0",
     "state": "not_configured",
@@ -64,7 +64,7 @@
   },
   {
     "id": "skiddle",
-    "lastAttempt": "2026-11-29T10:00:23.044Z",
+    "lastAttempt": "2026-11-30T11:18:07.124Z",
     "lastSuccess": null,
     "parserVersion": "1.2.0",
     "state": "not_configured",
