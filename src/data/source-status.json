@@ -1,8 +1,8 @@
 [
   {
     "id": "chester-bid",
-    "lastAttempt": "2026-12-10T16:35:28.511Z",
-    "lastSuccess": "2026-12-10T16:35:28.511Z",
+    "lastAttempt": "2026-12-11T17:51:00.716Z",
+    "lastSuccess": "2026-12-11T17:51:00.716Z",
     "parserVersion": "1.2.0",
     "state": "ok",
     "candidates": 58,
@@ -16,37 +16,31 @@
   },
   {
     "id": "telfords-warehouse",
-    "lastAttempt": "2026-12-10T16:35:28.511Z",
-    "lastSuccess": "2026-12-10T16:35:28.511Z",
+    "lastAttempt": "2026-12-11T17:51:00.716Z",
+    "lastSuccess": "2026-12-11T17:51:00.716Z",
     "parserVersion": "1.2.0",
     "state": "ok",
-    "candidates": 20,
+    "candidates": 19,
     "excluded": {
       "locality": 0,
       "scope": 0,
       "expired": 0
     },
-    "count": 20,
-    "message": "20 current local events verified"
+    "count": 19,
+    "message": "19 current local events verified"
   },
   {
     "id": "that-beer-place",
-    "lastAttempt": "2026-12-10T16:35:28.511Z",
+    "lastAttempt": "2026-12-11T17:51:00.716Z",
     "lastSuccess": "2026-12-10T16:35:28.511Z",
     "parserVersion": "1.2.0",
-    "state": "ok",
-    "candidates": 0,
-    "excluded": {
-      "locality": 0,
-      "scope": 0,
-      "expired": 0
-    },
+    "state": "error",
     "count": 0,
-    "message": "0 current local events verified"
+    "message": "Publisher returned invalid JSON"
   },
   {
     "id": "cheshire-swing-cats",
-    "lastAttempt": "2026-12-10T16:35:28.511Z",
+    "lastAttempt": "2026-12-11T17:51:00.716Z",
     "lastSuccess": null,
     "parserVersion": "1.2.0",
     "state": "error",
@@ -55,7 +49,7 @@
   },
   {
     "id": "ticketmaster-discovery",
-    "lastAttempt": "2026-12-10T16:35:28.511Z",
+    "lastAttempt": "2026-12-11T17:51:00.716Z",
     "lastSuccess": null,
     "parserVersion": "1.2.0",
     "state": "not_configured",
@@ -64,7 +58,7 @@
   },
   {
     "id": "skiddle",
-    "lastAttempt": "2026-12-10T16:35:28.511Z",
+    "lastAttempt": "2026-12-11T17:51:00.716Z",
     "lastSuccess": null,
     "parserVersion": "1.2.0",
     "state": "not_configured",
