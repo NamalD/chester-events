@@ -1,105 +1,5 @@
 [
   {
-    "id": "d0974a9a26de0921",
-    "title": "The Coach House Quiz Night",
-    "description": "",
-    "startDate": "2026-12-28",
-    "endDate": "2026-12-28",
-    "startTime": "19:30",
-    "startUtc": "2026-12-28T19:30:00.000Z",
-    "endUtc": "2026-12-28T21:30:00.000Z",
-    "timezone": "Europe/London",
-    "allDay": false,
-    "venue": null,
-    "address": null,
-    "latitude": null,
-    "longitude": null,
-    "categories": [
-      "Other"
-    ],
-    "price": "£1",
-    "status": "scheduled",
-    "issues": [
-      "Venue not listed"
-    ],
-    "stale": false,
-    "seriesId": null,
-    "sources": [
-      {
-        "sourceId": "chester-bid",
-        "sourceEventId": "10002272",
-        "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2026-12-28/",
-        "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
-        "localityBasis": "source-curation",
-        "original": {
-          "title": "The Coach House Quiz Night",
-          "utcStart": "2026-12-28 19:30:00",
-          "utcEnd": "2026-12-28 21:30:00",
-          "start": "2026-12-28 19:30:00",
-          "end": "2026-12-28 21:30:00",
-          "timezone": "Europe/London",
-          "venue": null,
-          "address": null,
-          "categories": [],
-          "price": "£1",
-          "status": null,
-          "modified": "2026-05-18 08:19:55"
-        }
-      }
-    ]
-  },
-  {
-    "id": "5fb2d5474921fffd",
-    "title": "Quiz Night at the Liverpool Arms",
-    "description": "",
-    "startDate": "2026-12-28",
-    "endDate": "2026-12-28",
-    "startTime": "20:00",
-    "startUtc": "2026-12-28T20:00:00.000Z",
-    "endUtc": "2026-12-28T23:00:00.000Z",
-    "timezone": "Europe/London",
-    "allDay": false,
-    "venue": null,
-    "address": null,
-    "latitude": null,
-    "longitude": null,
-    "categories": [
-      "Other"
-    ],
-    "price": null,
-    "status": "scheduled",
-    "issues": [
-      "Venue not listed"
-    ],
-    "stale": false,
-    "seriesId": null,
-    "sources": [
-      {
-        "sourceId": "chester-bid",
-        "sourceEventId": "10000709",
-        "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2026-12-28/",
-        "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
-        "localityBasis": "source-curation",
-        "original": {
-          "title": "Quiz Night at the Liverpool Arms",
-          "utcStart": "2026-12-28 20:00:00",
-          "utcEnd": "2026-12-28 23:00:00",
-          "start": "2026-12-28 20:00:00",
-          "end": "2026-12-28 23:00:00",
-          "timezone": "Europe/London",
-          "venue": null,
-          "address": null,
-          "categories": [],
-          "price": null,
-          "status": null,
-          "modified": "2026-07-10 10:16:15"
-        }
-      }
-    ]
-  },
-  {
     "id": "91aed46a63e2d7a8",
     "title": "Cinema Night at Chez Jules",
     "description": "",
@@ -130,7 +30,7 @@
         "sourceEventId": "10000316",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2026-12-30/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -180,7 +80,7 @@
         "sourceEventId": "9028",
         "url": "https://www.chesterbid.co.uk/event/nye-party-at-cafe-barbette/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "NYE PARTY AT CAFE BARBETTE",
@@ -232,7 +132,7 @@
         "sourceEventId": "9079",
         "url": "https://www.chesterbid.co.uk/event/the-guilds-80s-new-years-eve-party-featuring-pat-sharp/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Guild’s 80s New Year’s Eve Party featuring Pat Sharp",
@@ -284,7 +184,7 @@
         "sourceEventId": "9109",
         "url": "https://www.chesterbid.co.uk/event/new-years-eve-at-slug-lettuce/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "New Years Eve at Slug & Lettuce",
@@ -336,7 +236,7 @@
         "sourceEventId": "9113",
         "url": "https://www.chesterbid.co.uk/event/midnight-mischief-at-be-at-one/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "MIDNIGHT MISCHIEF AT BE AT ONE",
@@ -388,7 +288,7 @@
         "sourceEventId": "10000504",
         "url": "https://www.chesterbid.co.uk/event/chester-makers-market/2027-01-02/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Chester Makers Market",
@@ -438,7 +338,7 @@
         "sourceEventId": "10001905",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-01-03/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -488,7 +388,7 @@
         "sourceEventId": "10002273",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-01-04/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -538,7 +438,7 @@
         "sourceEventId": "10000710",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-01-04/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -588,7 +488,7 @@
         "sourceEventId": "10000317",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-01-06/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -638,7 +538,7 @@
         "sourceEventId": "10001906",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-01-10/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -688,7 +588,7 @@
         "sourceEventId": "10002274",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-01-11/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -738,7 +638,7 @@
         "sourceEventId": "10000711",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-01-11/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -788,7 +688,7 @@
         "sourceEventId": "10000318",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-01-13/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -838,7 +738,7 @@
         "sourceEventId": "10001907",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-01-17/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -888,7 +788,7 @@
         "sourceEventId": "10002275",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-01-18/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -938,7 +838,7 @@
         "sourceEventId": "10000712",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-01-18/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -988,7 +888,7 @@
         "sourceEventId": "10000319",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-01-20/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -1038,7 +938,7 @@
         "sourceEventId": "10001908",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-01-24/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -1088,7 +988,7 @@
         "sourceEventId": "10002276",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-01-25/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -1138,7 +1038,7 @@
         "sourceEventId": "10000713",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-01-25/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -1188,7 +1088,7 @@
         "sourceEventId": "10000320",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-01-27/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -1238,7 +1138,7 @@
         "sourceEventId": "10001909",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-01-31/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -1288,7 +1188,7 @@
         "sourceEventId": "10002277",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-02-01/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -1338,7 +1238,7 @@
         "sourceEventId": "10000714",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-02-01/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -1388,7 +1288,7 @@
         "sourceEventId": "10000321",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-02-03/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -1438,7 +1338,7 @@
         "sourceEventId": "10000505",
         "url": "https://www.chesterbid.co.uk/event/chester-makers-market/2027-02-06/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Chester Makers Market",
@@ -1488,7 +1388,7 @@
         "sourceEventId": "10001910",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-02-07/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -1538,7 +1438,7 @@
         "sourceEventId": "10002278",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-02-08/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -1588,7 +1488,7 @@
         "sourceEventId": "10000715",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-02-08/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -1638,7 +1538,7 @@
         "sourceEventId": "10000322",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-02-10/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -1688,7 +1588,7 @@
         "sourceEventId": "10002755",
         "url": "https://www.chesterbid.co.uk/event/adults-night-at-the-hole-in-wand/2027-02-12/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Adult Nights at The Hole in Wand",
@@ -1738,7 +1638,7 @@
         "sourceEventId": "10001911",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-02-14/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -1788,7 +1688,7 @@
         "sourceEventId": "10002279",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-02-15/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -1838,7 +1738,7 @@
         "sourceEventId": "10000716",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-02-15/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -1888,7 +1788,7 @@
         "sourceEventId": "10000323",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-02-17/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -1938,7 +1838,7 @@
         "sourceEventId": "10001912",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-02-21/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -1988,7 +1888,7 @@
         "sourceEventId": "10002280",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-02-22/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -2038,7 +1938,7 @@
         "sourceEventId": "10000717",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-02-22/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -2088,7 +1988,7 @@
         "sourceEventId": "10000324",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-02-24/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -2138,7 +2038,7 @@
         "sourceEventId": "10001913",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-02-28/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -2188,7 +2088,7 @@
         "sourceEventId": "10002281",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-03-01/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -2238,7 +2138,7 @@
         "sourceEventId": "10000718",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-03-01/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -2288,7 +2188,7 @@
         "sourceEventId": "10000325",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-03-03/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -2338,7 +2238,7 @@
         "sourceEventId": "10000506",
         "url": "https://www.chesterbid.co.uk/event/chester-makers-market/2027-03-06/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Chester Makers Market",
@@ -2388,7 +2288,7 @@
         "sourceEventId": "10001914",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-03-07/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -2438,7 +2338,7 @@
         "sourceEventId": "10002282",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-03-08/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -2488,7 +2388,7 @@
         "sourceEventId": "10000719",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-03-08/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -2538,7 +2438,7 @@
         "sourceEventId": "10000326",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-03-10/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -2588,7 +2488,7 @@
         "sourceEventId": "10001915",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-03-14/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -2638,7 +2538,7 @@
         "sourceEventId": "10002283",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-03-15/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -2688,7 +2588,7 @@
         "sourceEventId": "10000720",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-03-15/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -2738,7 +2638,7 @@
         "sourceEventId": "10000327",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-03-17/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -2788,7 +2688,7 @@
         "sourceEventId": "10001916",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-03-21/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -2838,7 +2738,7 @@
         "sourceEventId": "10002284",
         "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-03-22/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "The Coach House Quiz Night",
@@ -2888,7 +2788,7 @@
         "sourceEventId": "10000721",
         "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-03-22/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Quiz Night at the Liverpool Arms",
@@ -2938,7 +2838,7 @@
         "sourceEventId": "10000328",
         "url": "https://www.chesterbid.co.uk/event/cinema-night-at-chez-jules/2027-03-24/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "Cinema Night at Chez Jules",
@@ -2988,7 +2888,7 @@
         "sourceEventId": "10001917",
         "url": "https://www.chesterbid.co.uk/event/big-fat-quiz-on-the-roof-2/2027-03-28/",
         "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
+        "checkedAt": "2026-12-29T09:16:09.089Z",
         "localityBasis": "source-curation",
         "original": {
           "title": "BIG FAT QUIZ ON THE ROOF",
@@ -3003,6 +2903,106 @@
           "price": null,
           "status": null,
           "modified": "2025-11-10 10:50:36"
+        }
+      }
+    ]
+  },
+  {
+    "id": "e85fc006f5b73f23",
+    "title": "The Coach House Quiz Night",
+    "description": "",
+    "startDate": "2027-03-29",
+    "endDate": "2027-03-29",
+    "startTime": "19:30",
+    "startUtc": "2027-03-29T18:30:00.000Z",
+    "endUtc": "2027-03-29T20:30:00.000Z",
+    "timezone": "Europe/London",
+    "allDay": false,
+    "venue": null,
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "categories": [
+      "Other"
+    ],
+    "price": "£1",
+    "status": "scheduled",
+    "issues": [
+      "Venue not listed"
+    ],
+    "stale": false,
+    "seriesId": null,
+    "sources": [
+      {
+        "sourceId": "chester-bid",
+        "sourceEventId": "10002285",
+        "url": "https://www.chesterbid.co.uk/event/the-coach-house-quiz-night/2027-03-29/",
+        "bookingUrl": null,
+        "checkedAt": "2026-12-29T09:16:09.089Z",
+        "localityBasis": "source-curation",
+        "original": {
+          "title": "The Coach House Quiz Night",
+          "utcStart": "2027-03-29 18:30:00",
+          "utcEnd": "2027-03-29 20:30:00",
+          "start": "2027-03-29 19:30:00",
+          "end": "2027-03-29 21:30:00",
+          "timezone": "Europe/London",
+          "venue": null,
+          "address": null,
+          "categories": [],
+          "price": "£1",
+          "status": null,
+          "modified": "2026-05-18 08:19:55"
+        }
+      }
+    ]
+  },
+  {
+    "id": "4e894775e8645cfe",
+    "title": "Quiz Night at the Liverpool Arms",
+    "description": "",
+    "startDate": "2027-03-29",
+    "endDate": "2027-03-29",
+    "startTime": "20:00",
+    "startUtc": "2027-03-29T19:00:00.000Z",
+    "endUtc": "2027-03-29T22:00:00.000Z",
+    "timezone": "Europe/London",
+    "allDay": false,
+    "venue": null,
+    "address": null,
+    "latitude": null,
+    "longitude": null,
+    "categories": [
+      "Other"
+    ],
+    "price": null,
+    "status": "scheduled",
+    "issues": [
+      "Venue not listed"
+    ],
+    "stale": false,
+    "seriesId": null,
+    "sources": [
+      {
+        "sourceId": "chester-bid",
+        "sourceEventId": "10000722",
+        "url": "https://www.chesterbid.co.uk/event/quiz-night-at-the-liverpool-arms/2027-03-29/",
+        "bookingUrl": null,
+        "checkedAt": "2026-12-29T09:16:09.089Z",
+        "localityBasis": "source-curation",
+        "original": {
+          "title": "Quiz Night at the Liverpool Arms",
+          "utcStart": "2027-03-29 19:00:00",
+          "utcEnd": "2027-03-29 22:00:00",
+          "start": "2027-03-29 20:00:00",
+          "end": "2027-03-29 23:00:00",
+          "timezone": "Europe/London",
+          "venue": null,
+          "address": null,
+          "categories": [],
+          "price": null,
+          "status": null,
+          "modified": "2026-07-10 10:16:15"
         }
       }
     ]
@@ -3112,62 +3112,6 @@
     ]
   },
   {
-    "id": "bd1f00ebe7add1e8",
-    "title": "The Telford’s Quiz",
-    "description": "Drink and Think £1 per player. 8:30pm start.",
-    "startDate": "2026-12-28",
-    "endDate": "2026-12-28",
-    "startTime": "20:30",
-    "startUtc": "2026-12-28T20:30:00.000Z",
-    "endUtc": "2026-12-28T22:30:00.000Z",
-    "timezone": "Europe/London",
-    "allDay": false,
-    "venue": "Telford’s Warehouse",
-    "address": "Canal Basin, Tower Wharf, Chester, CH1 4EZ",
-    "latitude": null,
-    "longitude": null,
-    "categories": [
-      "Community"
-    ],
-    "price": null,
-    "status": "scheduled",
-    "issues": [],
-    "stale": false,
-    "seriesId": null,
-    "sources": [
-      {
-        "sourceId": "telfords-warehouse",
-        "sourceEventId": "6168",
-        "url": "https://www.telfordswarehousechester.com/event/the-telfords-quiz-237/",
-        "bookingUrl": null,
-        "checkedAt": "2026-12-28T09:31:14.725Z",
-        "original": {
-          "title": "The Telford’s Quiz",
-          "utcStart": "2026-12-28 20:30:00",
-          "utcEnd": "2026-12-28 22:30:00",
-          "start": "2026-12-28 20:30:00",
-          "end": "2026-12-28 22:30:00",
-          "timezone": "Europe/London",
-          "venue": "Telford’s Warehouse",
-          "address": "Canal Basin, Tower Wharf, Chester, CH1 4EZ",
-          "categories": [
-            "Events",
-            "Quiz",
-            "cheshire",
-            "Chester",
-            "Event",
-            "pub quiz",
-            "quiz",
-            "Telford's Warehouse"
-          ],
-          "price": null,
-          "status": null,
-          "modified": "2026-11-17 12:08:11"
-        }
-      }
-    ]
-  },
-  {
     "id": "9e80396bf4e91ce6",
     "title": "Telford’s Studio 26 NYE Disco Or Die",
     "description": "Screenshot Tickets £18 (See Link Above) This New Year’s Eve, we’re turning Telford’s into STUDIO 26 and heading straight back to the golden age of disco. Think Studio 54, mirror balls, flares, platforms, sequins and enough questionable 70s fashion choices to make your old family ",
@@ -3188,7 +3132,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3249,7 +3193,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3306,7 +3250,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3362,7 +3306,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3417,7 +3361,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3477,7 +3421,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3533,7 +3477,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3589,7 +3533,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3644,7 +3588,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3705,7 +3649,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3761,7 +3705,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3822,7 +3766,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3884,7 +3828,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
@@ -3939,7 +3883,7 @@
     "price": null,
     "status": "scheduled",
     "issues": [],
-    "stale": false,
+    "stale": true,
     "seriesId": null,
     "sources": [
       {
